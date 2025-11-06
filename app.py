@@ -19,6 +19,7 @@ import joblib
 MODELS_DIR = os.path.join(os.path.dirname(__file__), "ml_models")
 
 
+
 @st.cache_resource(show_spinner=False)
 def load_artifacts(models_dir: str) -> Tuple[Any, Dict[str, Any]]:
 
